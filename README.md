@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # InternHub – Smart Internship Lifecycle Management System
 
 > A complete, professional university internship management portal built with **Core PHP**, **Tailwind CSS**, **JavaScript**, and **Vite**.
@@ -302,3 +303,6 @@ location / {
 ## 📄 License
 
 MIT © 2025 InternHub. Built for academic internship management.
+=======
+# Internhub
+>>>>>>> fdb2d858f41ce798c6f039d7aef66235eabe7a89
